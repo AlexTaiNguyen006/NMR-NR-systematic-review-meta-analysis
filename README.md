@@ -1,15 +1,15 @@
-# NMN vs NR: Systematic Review and Network Meta-Analysis
+# NMN vs NR: Systematic Review and indirect comparison meta-analysis
 
-Systematic review and network meta-analysis comparing nicotinamide mononucleotide (NMN) and nicotinamide riboside (NR) supplementation on cardiometabolic outcomes in human RCTs.
+Systematic review and indirect comparison meta-analysis comparing nicotinamide mononucleotide (NMN) and nicotinamide riboside (NR) supplementation on cardiometabolic outcomes in human RCTs.
 
 **PROSPERO Registration:** [CRD420261330487](https://www.crd.york.ac.uk/prospero/display_record.php?RecordID=1330487)
 
 ## Overview
 
-This project includes 15 RCTs (5 NMN, 10 NR) in qualitative synthesis, of which 8 (4 NMN, 4 NR) contributed extractable data for quantitative network meta-analysis, yielding 73 effect sizes across 15 metabolic outcomes (14 eligible for indirect comparison; NAD+ excluded for unit incompatibility). Key analyses:
+This project includes 15 RCTs (5 NMN, 10 NR) in qualitative synthesis, of which 8 (4 NMN, 4 NR) contributed extractable data for quantitative indirect comparison meta-analysis, yielding 73 effect sizes across 15 metabolic outcomes (14 eligible for indirect comparison; NAD+ excluded for unit incompatibility). Key analyses:
 
 - Pairwise random-effects meta-analyses (NMN vs placebo, NR vs placebo)
-- Indirect network meta-analysis comparisons (NMN vs NR via Bucher method)
+- Indirect indirect comparison meta-analysis comparisons (NMN vs NR via Bucher method)
 - R/metafor REML validation
 - Leave-one-out sensitivity analyses
 - GRADE/CINeMA certainty of evidence ratings
@@ -24,7 +24,7 @@ data/
 src/                   Analysis scripts (Python + R)
 results/
   figures/             Forest plots, funnel plots, PRISMA flow, RoB, network, sensitivity, GRADE
-  tables/              Pairwise results, NMA results, supplementary tables S1-S10
+  tables/              Pairwise results, indirect comparison meta-analysis results, supplementary tables S1-S10
 ```
 
 ## Analysis Scripts
